@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Golden Valley – The Living Garden</title>
+<meta name="description" content="A peaceful animated 2D nature world where little creatures run, jump, swim and rest.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><text y='.9em' font-size='9'>🌿</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world" aria-label="Animated garden"></canvas>
+
+<section id="welcome" class="screen">
+  <div class="box">
+    <p class="sm">Welcome to</p>
+    <h1>Golden Valley</h1>
+    <h2>The Living Garden</h2>
+    <p class="tag">“Where every little creature has a place to play.”</p>
+    <button id="enter" class="big">Enter the Garden 🌿</button>
+  </div>
+</section>
+
+<section id="select" class="screen hide">
+  <div class="box wide">
+    <h3>Choose a garden</h3>
+    <div id="cards"></div>
+  </div>
+</section>
+
+<div id="gname" class="hide"></div>
+
+<nav id="bar">
+  <button id="bH" title="Home">🏠</button>
+  <button id="bG" title="Choose another garden">🐾</button>
+  <span class="sp"></span>
+  <button id="bN" title="Nature sounds (off)">🔊</button>
+  <button id="bM" title="Peaceful music (off)">🎵</button>
+  <button id="bT" title="Day / evening">🌙</button>
+  <button id="bF" title="Full screen">⛶</button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
